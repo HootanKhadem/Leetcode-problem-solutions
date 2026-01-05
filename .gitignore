@@ -36,3 +36,4 @@ replay_pid*
 /TopInterviewQuestionsEasy/target/classes/META-INF/TopInterviewQuestionsEasy.kotlin_module
 /TopInterviewQuestionsEasy/target/test-classes/META-INF/TopInterviewQuestionsEasy.kotlin_module
 /.idea/vcs.xml
+/.idea/
